@@ -2,12 +2,12 @@
 name: Sangbum
 username: sangbum
 bio: "Hi, I'm Sangbum, a Robotics Engineer."
-site: http://sangbum99.github.io
+site: http://sangbum0914.github.io
 avatar: profile.jpg
 email: leesab091435@gmail.com
 social:
     - title: "github"
-      url: "https://github.com/Sangbum99"
+      url: "https://github.com/sangbum0914"
     - title: "linkedin"
       url: "https://www.linkedin.com/in/Sangbum"
     - title: "instagram"

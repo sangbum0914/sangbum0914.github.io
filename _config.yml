@@ -3,7 +3,7 @@ subtitle: Robotics and Spatial AI Engineer | VI-SLAM
 description: >- # this means to ignore newlines until "baseurl:"
   devlopr-jekyll is a beautiful Jekyll Theme Built For Developers, which is optimized for speed and readability.
 
-url: "https://sangbum99.github.io" # the base hostname & protocol for your site, e.g. https://example.github.io
+url: "https://sangbum0914.github.io" # the base hostname & protocol for your site, e.g. https://example.github.io
 baseurl: "" # the subpath of your site, e.g. /blog
 
 # Navigation
@@ -31,7 +31,7 @@ author_bio: Hi, I am a <mark>VIO, SLAM</mark> engineer with a strong passion for
   I am always open to collaboration and happy to discuss any of my previous work. Please feel free to reach out with any questions 👏👏. 
 author_email: "leesab091435@gmail.com"
 author_location: South Korea
-author_website_url: "https://sangbum99.github.io/"
+author_website_url: "https://sangbum0914.github.io/"
 typewrite-text: I'm a Robotics and Spatial AI enginner for autonomous robots.
 hero_cover_img: sample_cover.jpg # replace this for changing homepage cover (eg. try cover.jpeg). Image should be in /assets/img
 
@@ -74,7 +74,7 @@ author_project_details:
 
 # social links
 # twitter_username: Sangbum
-github_username:  Sangbum99
+github_username:  sangbum0914
 instagram_username: sang_bum_lee_
 linkedin_username: Sangbum
 # facebook_username: Sangbum

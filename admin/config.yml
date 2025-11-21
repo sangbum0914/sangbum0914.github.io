@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: Sangbum99/Sangbum99.github.io
+  repo: sangbum0914/sangbum0914.github.io
   branch: master
   site_domain: agitated-northcutt-53b578.netlify.app
 
